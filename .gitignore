@@ -1,0 +1,18 @@
+# Arquivos gerados pelo scraper (podem conter PII)
+data/HTML/*
+data/CSV/*
+!data/HTML/.gitkeep
+!data/CSV/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+dist/
+*.egg-info/
+
+# IDEs
+.idea/
+.vscode/
